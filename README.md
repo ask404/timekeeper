@@ -2,6 +2,8 @@
 
 A small personal time tracker. Tap a category to start a timer, tap another to switch, and see where your week went.
 
+**Open it: https://ask404.github.io/timekeeper/**
+
 It is a web app meant to be installed on a phone's Home Screen. There is no account, no server, and nothing to pay for.
 
 The idea comes from [solidtime](https://github.com/solidtime-io/solidtime), pared down to what one person needs: a timer, time entries, categories, and a summary. It shares no code with solidtime.
@@ -23,7 +25,7 @@ That also means the only copy is on your device. **Removing the app from your Ho
 
 ## Install on an iPhone
 
-1. Open the app's address in Safari.
+1. Open https://ask404.github.io/timekeeper/ in Safari.
 2. Tap Share, then **Add to Home Screen**.
 3. Open Timekeeper from the Home Screen from then on.
 
