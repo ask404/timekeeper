@@ -63,6 +63,11 @@ Redraw the icons after editing `tools/make-icons.mjs`:
 npm run icons
 ```
 
+Two things to remember when adding features:
+
+- If you add a file the app needs to run, add it to the `SHELL` list in `sw.js`, or it will not be available offline.
+- This repo is public. Keep personal details, such as your own category names, out of the code. They belong in the app's data, which stays on your device.
+
 ### Publishing a change
 
 Push to `main`. GitHub Pages serves the repo as it is, usually within a minute.
