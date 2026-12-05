@@ -1,0 +1,11 @@
+{
+  "name": "timekeeper",
+  "private": true,
+  "type": "module",
+  "description": "A simple personal time tracker that keeps your data on your own device.",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "test": "node --test",
+    "icons": "node tools/make-icons.mjs"
+  }
+}
